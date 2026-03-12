@@ -9,7 +9,7 @@ Verity Finance leverages AI to generate accurate, data-driven financial reports.
 
 ## 📺 Demo
 
-[![Verity Finance Demo](https://img.shields.io/badge/Watch-Demo-red)](https://youtu.be/0B1hBPZt2DI)
+[![Verity Finance Demo](https://img.shields.io/badge/Watch-Demo-red)](https://drive.google.com/file/d/15QAca6RQ39xQqmnB70sciMoJC8nvOE_1/view?usp=sharing)
 
 > 🎥 Click the badge above to watch Verity Finance in action!
 
